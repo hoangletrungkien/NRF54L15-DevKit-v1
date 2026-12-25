@@ -2,7 +2,7 @@
 
 A compact 4-layer development board for the **Nordic nRF54L15** SoC, integrating power management, USB-C connectivity, an on-board debugger, and a tuned 2.4 GHz PCB antenna.
 
-[Key Features](#key-features) • [RF Performance](#rf-performance) • [Documentation & Files](#documentation--files)
+[Key Features](#key-features) • [3D Views](#3d-views) • [RF Performance](#rf-performance) • [Documentation & Files](#documentation--files)
 
 ---
 
@@ -13,6 +13,14 @@ A compact 4-layer development board for the **Nordic nRF54L15** SoC, integrating
 - **On-Board Debugger:** [Nordic nRF52820](https://www.nordicsemi.com/Products/nRF52820) acting as a USB-to-SWD/UART bridge over USB-C, powered by a [TI TPS63900](https://www.ti.com/product/TPS63900) buck-boost converter.
 - **Expansion & I/O:** Full GPIO breakout headers, dedicated SWD debug headers, user/reset buttons, user LED, and a `U.FL` connector for the debugger MCU.
 - **PCB Design:** 4-layer board (`1.61 mm` thickness) designed in [KiCad](https://www.kicad.org/).
+
+---
+
+## 3D Views
+
+| Top View | Bottom View |
+| :---: | :---: |
+| ![Top View](./nrf54_top.png) | ![Bottom View](./nrf54_bot.png) |
 
 ---
 
@@ -31,10 +39,10 @@ The 2.4 GHz antenna matching network was simulated and optimized across the `2.0
 
 ## Documentation & Files
 
-- **KiCad Schematics:** [`nrf54l15.kicad_sch`](./nrf54-nrf54L15.kicad_sch) 
-- **PCB Layers (PDF):** [PCB Stack-up & Layers](./nrf54L15-pcb.pdf>)
-- **3D Views:** [Top View](./nrf54_top.png>) • [Bottom View](./nrf54_bot.png>)
-- **RF Simulation:** [ADS & HFSS Report](./HFSS_report.pdf>)
+- **Schematic:** [`nrf54-nrf54L15.kicad_sch`](./nrf54-nrf54L15.kicad_sch)
+- **PCB Layers (PDF):** [PCB Stack-up & Layers (`nrf54L15-pcb.pdf`)](./nrf54L15-pcb.pdf)
+- **RF Simulation (PDF):** [ADS & HFSS Report (`HFSS_report.pdf`)](./HFSS_report.pdf)
+- **3D Renders:** [Top View (`nrf54_top.png`)](./nrf54_top.png) • [Bottom View (`nrf54_bot.png`)](./nrf54_bot.png)
 
 ---
 
