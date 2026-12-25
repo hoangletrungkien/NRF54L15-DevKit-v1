@@ -1,0 +1,1 @@
+# NRF54L15-DevKit-v1
